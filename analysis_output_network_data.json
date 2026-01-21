@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "E_TimePoint",
+      "label": "现金流量时点错误",
+      "type": "error"
+    },
+    {
+      "id": "E_DiscountPeriod",
+      "label": "折现期数错配",
+      "type": "error"
+    },
+    {
+      "id": "规范不足_formula",
+      "label": "规范不足_formula",
+      "type": "norm"
+    },
+    {
+      "id": "有涂改",
+      "label": "有涂改",
+      "type": "behavior"
+    },
+    {
+      "id": "E_IRR_Interpolation",
+      "label": "IRR内插法精度不足",
+      "type": "error"
+    }
+  ],
+  "edges": [
+    {
+      "source": "E_DiscountPeriod",
+      "target": "规范不足_formula",
+      "weight": 2
+    },
+    {
+      "source": "E_DiscountPeriod",
+      "target": "有涂改",
+      "weight": 2
+    },
+    {
+      "source": "E_IRR_Interpolation",
+      "target": "规范不足_formula",
+      "weight": 1
+    },
+    {
+      "source": "E_IRR_Interpolation",
+      "target": "有涂改",
+      "weight": 1
+    },
+    {
+      "source": "E_TimePoint",
+      "target": "规范不足_formula",
+      "weight": 1
+    },
+    {
+      "source": "E_TimePoint",
+      "target": "有涂改",
+      "weight": 1
+    }
+  ]
+}

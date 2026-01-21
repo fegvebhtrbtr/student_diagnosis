@@ -1,0 +1,152 @@
+{
+    "students": [
+        {
+            "id": "S01",
+            "cognitive_attributes": {
+                "A1": 0,
+                "A2": 1,
+                "A3": 0,
+                "A4": 0,
+                "A5": 1
+            },
+            "norm_scores": {
+                "flowchart": 2,
+                "formula": 1,
+                "unit": 2
+            },
+            "errors": [
+                "E_DiscountPeriod"
+            ],
+            "process_features": {
+                "step_count": 6,
+                "has_correction": true,
+                "deviation_rate_npv": 0.08,
+                "confidence": 0.90
+            }
+        },
+        {
+            "id": "S02",
+            "cognitive_attributes": {
+                "A1": 1,
+                "A2": 1,
+                "A3": 1,
+                "A4": 1,
+                "A5": 1
+            },
+            "norm_scores": {
+                "flowchart": 2,
+                "formula": 2,
+                "unit": 2
+            },
+            "errors": [],
+            "process_features": {
+                "step_count": 7,
+                "has_correction": false,
+                "deviation_rate_npv": 0.5,
+                "confidence": 0.95
+            }
+        },
+        {
+            "id": "S03",
+            "cognitive_attributes": {
+                "A1": 0,
+                "A2": 1,
+                "A3": 0,
+                "A4": 0,
+                "A5": 1
+            },
+            "norm_scores": {
+                "flowchart": 2,
+                "formula": 1,
+                "unit": 2
+            },
+            "errors": [
+                "E_DiscountPeriod"
+            ],
+            "process_features": {
+                "step_count": 5,
+                "has_correction": true,
+                "deviation_rate_npv": 46.86,
+                "confidence": 0.85
+            }
+        },
+        {
+            "id": "S04",
+            "cognitive_attributes": {
+                "A1": 1,
+                "A2": 1,
+                "A3": 1,
+                "A4": 0,
+                "A5": 1
+            },
+            "norm_scores": {
+                "flowchart": 2,
+                "formula": 1,
+                "unit": 2
+            },
+            "errors": [
+                "E_IRR_Interpolation"
+            ],
+            "process_features": {
+                "step_count": 6,
+                "has_correction": true,
+                "deviation_rate_irr": -0.62,
+                "confidence": 0.90
+            }
+        },
+        {
+            "id": "S09",
+            "cognitive_attributes": {
+                "A1": 0.5,
+                "A2": 1
+            },
+            "norm_scores": {
+                "flowchart": 2,
+                "formula": 1,
+                "unit": 2
+            },
+            "errors": [
+                "E_TimePoint"
+            ],
+            "process_features": {
+                "step_count": 3,
+                "has_correction": true,
+                "deviation_rate_pv": 5.15,
+                "confidence": 0.88
+            }
+        },
+        {
+            "id": "S10",
+            "cognitive_attributes": {
+                "A1": 1,
+                "A2": 1
+            },
+            "norm_scores": {
+                "flowchart": 2,
+                "formula": 2,
+                "unit": 2
+            },
+            "errors": [],
+            "process_features": {
+                "step_count": 3,
+                "has_correction": false,
+                "deviation_rate_pv": 0.0,
+                "confidence": 0.95
+            }
+        }
+    ],
+    "metadata": {
+        "cognitive_attribute_def": {
+            "A1": "资金时间价值计算",
+            "A2": "现金流量图绘制",
+            "A3": "净现值(NPV)计算",
+            "A4": "内部收益率(IRR)计算",
+            "A5": "静态投资回收期计算"
+        },
+        "error_type_def": {
+            "E_DiscountPeriod": "折现期数错配",
+            "E_IRR_Interpolation": "IRR内插法精度不足",
+            "E_TimePoint": "现金流量时点错误"
+        }
+    }
+}

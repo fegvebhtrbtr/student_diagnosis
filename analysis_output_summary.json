@@ -1,0 +1,12 @@
+{
+  "sample_size": 6,
+  "clusters_identified": 3,
+  "norm_mastery_correlation": 0.4134,
+  "strong_associations_count": 2,
+  "intervention_strategies_generated": 3,
+  "notes": [
+    "此为小样本探索性分析，结果具有启发性但需扩大样本验证。",
+    "A3、A4属性数据不完整，热力图结果需谨慎解读。",
+    "关联规则基于共现统计，不代表因果关系。"
+  ]
+}

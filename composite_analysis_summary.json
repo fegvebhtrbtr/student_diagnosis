@@ -1,0 +1,21 @@
+{
+  "total_students": 6,
+  "missing_values_analysis": {
+    "A1": "6/6 complete",
+    "A2": "6/6 complete",
+    "A3": "4/6 complete (missing in S09-S10)",
+    "A4": "4/6 complete (missing in S09-S10)",
+    "A5": "4/6 complete"
+  },
+  "error_distribution": {
+    "E_DiscountPeriod": 2,
+    "E_IRR_Interpolation": 1,
+    "E_TimePoint": 1,
+    "NoError": 2
+  },
+  "norm_scores_summary": {
+    "flowchart_mean": 2.0,
+    "formula_mean": 1.3333333333333333,
+    "unit_mean": 2.0
+  }
+}
